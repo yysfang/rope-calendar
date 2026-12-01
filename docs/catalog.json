@@ -946,17 +946,18 @@
         "venue": "待公布",
         "startDate": "2026-12-18",
         "endDate": "2026-12-22",
-        "dateStatus": "planned",
-        "dateLabel": "2026年12月18—22日（暂定）",
-        "registrationDeadline": null,
+        "dateStatus": "confirmed",
+        "dateLabel": "2026年12月18—22日（赛会时间）",
+        "scheduleType": "event-period",
+        "registrationDeadline": "2026-12-09",
         "organizer": "国家体育总局社会体育指导中心、中国毽球跳绳协会",
-        "summary": "赛事平台列出12月18—22日，设于广州花都。",
-        "eligibility": "正式规程及参赛要求待公布。",
-        "sourceName": "中国毽球跳绳协会赛事平台",
-        "sourceUrl": "https://www.crsa.cc/#/pages/event/eventDetail/index?id=30399",
+        "summary": "12月18—22日在广州花都举行，预报名已开启；正式竞赛规程待发布。",
+        "eligibility": "联赛分站赛公开组各单项前3名；精英组及不限组别各单项前6名可参加总决赛对应项目。个人资格限本人，集体项目换人不得超过50%；具体以正式规程为准。",
+        "sourceName": "CJRU绳队友 · 总决赛预报名公告",
+        "sourceUrl": "https://www.crsa.cc/#/pages/noteceDetail/index?id=685",
         "documents": [],
         "year": 2026,
-        "scheduleNote": "报名平台暂列12月18—22日，报到、比赛日、场馆及报名要求以正式竞赛通知为准。"
+        "scheduleNote": "12月18—22日为公告公布的赛会时间。预报名平台显示12月9日14:59截止；场馆、单项比赛日与正式参赛要求以随后发布的竞赛规程为准。公告附有入围资格名单。"
       },
       {
         "id": "national-duanwei-ningxia-2026",
@@ -2565,8 +2566,8 @@
         "year": 2026
       }
     ],
-    "reviewedAt": "2026-11-23T16:28:26Z",
-    "updateNote": "补齐东营段位赛总决赛场馆和报到安排，更新全国锦标赛及联赛总决赛暂定赛期，增补全港精英赛章程及广西、上海等赛事。",
+    "reviewedAt": "2026-12-01T01:00:57Z",
+    "updateNote": "全国跳绳联赛总决赛公布12月18—22日赛会时间并开启预报名，已补充报名期限与参赛资格。",
     "coverageNote": "本次补核河北、宁夏段位赛最新通知。既往逐省核查中部分官方来源访问受限、部分规程未公开，京津冀邀请赛等线索仍待补核；检索未发现不等于没有赛事。",
     "sources": [
       {
