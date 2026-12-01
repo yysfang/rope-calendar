@@ -1,0 +1,51 @@
+{
+  "auditedAt": "2026-12-01T01:00:57Z",
+  "timezone": "Asia/Shanghai",
+  "scope": [
+    {
+      "source": "中国毽球跳绳协会官网及绳队友公告",
+      "urls": [
+        "http://www.chinajiansheng.com.cn/xhjs/",
+        "https://loopdata.loopsports.cn/notice_culture/list",
+        "https://loopdata.loopsports.cn/notice_culture/detail?id=685",
+        "https://loopdata.loopsports.cn/china_rope_match/detail?id=30399"
+      ],
+      "result": "官网通知目录暂未同步11月下旬跳绳专项公告。绳队友公告新增11月27日总决赛预报名通知：12月18—22日在广州花都举行，公开组各单项前3名、精英组及不限组别各单项前6名获相应项目资格；个人不得换人，集体换人不超50%。赛事报名平台显示12月9日14:59关闭，正式规程未发布。公告附公开入围资格名单。"
+    },
+    {
+      "source": "中国学生体育联合会",
+      "urls": [
+        "https://www.sports.edu.cn/tapi/ssportweb/dataList.jsp?channelSerialNo=s35_a_k",
+        "https://www.sports.edu.cn/web/k/content_400.shtml"
+      ],
+      "result": "11月26日发布全国中小学生跳绳联赛（训练营）运营商征集公告，尚非确定的赛事赛期或参赛规程，未新建赛事。"
+    },
+    {
+      "source": "国际跳绳联合会及地区主办方",
+      "urls": [
+        "https://ijru.sport/events",
+        "https://ijru.sport/2027-world-championships",
+        "https://erso.info/competitions/",
+        "https://www.jrfs.org.sg/championship"
+      ],
+      "result": "IJRU世界赛与同期赛事仍按现有资料；ISF独立规则附录未公布。韩国公开赛已列出的5月1—3日比赛日期与IJRU日程一致。泰国赛事IJRU整体日期跨至12月1日，但现有竞赛日期依主办方手册为11月28—29日。"
+    },
+    {
+      "source": "省级赛事与赛事平台增量核对",
+      "urls": [
+        "https://loopdata.loopsports.cn/china_rope_match/list",
+        "https://loopdata.loopsports.cn/china_rope_match/detail?id=30390",
+        "https://loopdata.loopsports.cn/china_rope_match/detail?id=30394"
+      ],
+      "result": "目录总数由上轮189增至192，新增的佛山、潍坊、成都项目为市区赛或商业赛事，未达收录层级。安徽宿州站仍仅有简短通知；湖南湘绳超规程确认12月11日报到、12—13日比赛，现有记录一致。"
+    }
+  ],
+  "publicChanges": [
+    "广州花都全国跳绳联赛总决赛按新预报名公告确认为12月18—22日赛会时间，进入月历；更新报名期限、参赛资格和官方公告入口。"
+  ],
+  "pending": [
+    "全国跳绳锦标赛浙江上虞站正式赛期、场馆及规程；花都总决赛正式规程、单项赛程与场馆。",
+    "江苏段位赛延期后的新赛期；肃北段位赛正式公告。",
+    "各省体育和教育来源本轮只做重点增量检索，尚未逐省逐公众号完成全量复查。"
+  ]
+}
