@@ -1,0 +1,47 @@
+{
+  "auditedAt": "2026-12-03T05:47:41.928Z",
+  "timezone": "Asia/Shanghai",
+  "scope": [
+    {
+      "source": "中国毽球跳绳协会官网与绳队友赛事平台",
+      "urls": [
+        "http://www.chinajiansheng.com.cn/xhjs/",
+        "https://loopdata.loopsports.cn/china_rope_match/list",
+        "https://loopdata.loopsports.cn/china_rope_match/detail?id=30408",
+        "https://loopdata.loopsports.cn/china_rope_match/detail?id=30390",
+        "https://loopdata.loopsports.cn/china_rope_match/detail?id=30394"
+      ],
+      "result": "新增肃北报名条目；宿州仅有平台日期与简短通知；湘绳超规程与既有参赛日一致，补平台截止时刻。花都公告仍按现有12月1日更新，未用采购拟定日期覆盖。"
+    },
+    {
+      "source": "地方公开赛后信息",
+      "urls": [
+        "https://www.xiongan.gov.cn/20261123/c87e2eb434f44953ad2dec295640adfe/c.html",
+        "https://tyxy.cdu.edu.cn/info/1039/8364.htm",
+        "https://www.swpu.edu.cn/tyx/info/1261/17603.htm",
+        "https://www.longlin.gov.cn/index.php?c=show&id=89641",
+        "https://www.gxnews.com.cn/staticpages/20261201/newgx6b0e3076-22021740.shtml"
+      ],
+      "result": "核对河北段位赛实际比赛日、四川贡嘎杯赛会安排及广西学生赛日期与百色场馆。"
+    },
+    {
+      "source": "学体联与国际主办方",
+      "urls": [
+        "https://www.sports.edu.cn/tapi/ssportweb/dataList.jsp?channelSerialNo=s35_a_k",
+        "https://ijru.sport/events",
+        "https://ijru.sport/2027-world-championships",
+        "https://jjru.sport/jjru/world-jump-rope-masters-games-2027-en2/"
+      ],
+      "result": "学体联未见新的确定赛期通知；保留世锦赛、挪威公开赛、ISF及京都既有记录。"
+    }
+  ],
+  "publicChanges": [
+    "新增甘肃酒泉肃北站，按公开报名平台标赛会时间。",
+    "补充安徽宿州站平台暂列赛期、湖南湘绳超报名截止时刻与河北站实际比赛日。",
+    "确认四川贡嘎杯和广西中小学生跳绳赛的赛会时间与场馆。"
+  ],
+  "pending": [
+    "肃北和宿州正式逐日竞赛安排及场馆；江苏延期后新赛期；花都联赛总决赛正式规程；全国锦标赛浙江上虞正式赛期。",
+    "本轮为重点增量核查，未完成31省体育与教育渠道逐省全量复查。"
+  ]
+}
