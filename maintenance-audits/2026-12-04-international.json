@@ -1,0 +1,56 @@
+{
+  "checkedAt": "2026-12-04T14:18:47Z",
+  "scope": "国际赛事专项核查",
+  "sourcesChecked": [
+    {
+      "name": "IJRU赛事日历与韩国公开赛专页",
+      "url": "https://ijru.sport/events/2027/4/30/korea-open-rope-skipping-championship-2027-amp-invitational",
+      "finding": "2027年4月30日至5月5日为完整赛会时间；5月1日至3日比赛，4日训练营，5日离会。"
+    },
+    {
+      "name": "IJRU世锦赛专页",
+      "url": "https://ijru.sport/2027-world-championships",
+      "finding": "赛事周仍为2027年6月27日至7月4日；挪威公开赛和ISF同期赛仍分列，无新增正式补充文件。"
+    },
+    {
+      "name": "日本跳绳联盟京都大师赛概要",
+      "url": "https://jjru.sport/jjru/world-jump-rope-masters-games-2027-en2/",
+      "finding": "6月5日至6日赛期未变；新概要列出两日项目、青少年及成人年龄组别。"
+    },
+    {
+      "name": "Universal Jump Rope主办方公告",
+      "url": "https://ujumprope.org/ujr2027_1/",
+      "finding": "公布2027年夏季匈牙利UJR锦标赛暨世界杯；赛期、场馆、报名及规程未公布。"
+    },
+    {
+      "name": "ERSO竞赛目录",
+      "url": "https://erso.info/competitions/",
+      "finding": "2027欧洲表演赛仍征集承办方，无确定赛期或举办地。"
+    },
+    {
+      "name": "新加坡跳绳联合会",
+      "url": "https://www.jrfs.org.sg/",
+      "finding": "2026公开赛信息与现有记录一致，未见2027赛事公告。"
+    },
+    {
+      "name": "AJRU官网与中国香港跳绳总会赛历",
+      "urls": [
+        "https://ajru.sport/",
+        "https://www.hkropeskipping.org/%E8%B3%BD%E4%BA%8B%E6%99%82%E9%96%93%E8%A1%A8"
+      ],
+      "finding": "未发现比现有目录更新的2027洲际赛确切赛期；香港赛历确认韩国公开赛完整赛会时间。"
+    }
+  ],
+  "unavailableSources": [
+    {
+      "name": "ISF跳绳专页",
+      "url": "https://isfsports.org/sports/jump-rope/",
+      "finding": "本轮网页访问失败；不能据此判断没有新公告。"
+    }
+  ],
+  "changes": [
+    "韩国公开赛改为4月30日至5月5日赛会时间，保留1日至3日比赛日说明。",
+    "新增2027年匈牙利UJR赛事计划，未编造赛期和场馆。",
+    "京都大师赛补充项目和年龄组别，报名与场馆继续待公布。"
+  ]
+}
