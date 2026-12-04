@@ -889,19 +889,20 @@
       "province": "浙江",
       "city": "绍兴市上虞区",
       "venue": "待公布",
-      "startDate": null,
-      "endDate": null,
-      "dateStatus": "planned",
-      "dateLabel": "2026年12月（暂定）",
+      "startDate": "2026-12-25",
+      "endDate": "2026-12-29",
+      "dateStatus": "confirmed",
+      "dateLabel": "2026年12月25—29日（赛会时间）",
+      "scheduleType": "event-period",
       "registrationDeadline": null,
       "organizer": "国家体育总局社会体育指导中心、中国毽球跳绳协会",
-      "summary": "拟于12月在浙江绍兴上虞举办，确切赛期和场馆待公布。",
-      "eligibility": "正式规程及参赛要求待公布。",
-      "sourceName": "中国毽球跳绳协会 · 第四批承办单位公示",
-      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MjM5MDQwMTgxNQ%3D%3D&mid=2649262553&idx=1&sn=1359001f197a0f4efd61a2caf178600c",
+      "summary": "12月25—29日在浙江绍兴上虞举行，预报名已开启。",
+      "eligibility": "锦标组由省级体育部门或协会组队，公开组面向学校和俱乐部；资格要求以赛事通知和正式竞赛规程为准。",
+      "sourceName": "CJRU绳队友 · 全国跳绳锦标赛通知",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MjM5MDQwMTgxNQ%3D%3D&mid=2649262698&idx=1&sn=96e6ed0fbdb1a7ce2685960c9744ba24",
       "documents": [],
       "year": 2026,
-      "scheduleNote": "承办单位为绍兴市上虞区教育体育局、绍兴上虞文旅集团有限公司。"
+      "scheduleNote": "12月25—29日为赛事公告公布的赛会时间，具体比赛日、场馆及正式竞赛规程待公布。"
     },
     {
       "id": "national-league-luocheng-2026",
@@ -2593,8 +2594,8 @@
       "scheduleNote": "12月10—14日为报名平台赛会时间，不是正式比赛日。系统显示12月8日00:00截止（即12月7日24:00）；具体比赛日及场馆以组委会后续通知为准。"
     }
   ],
-  "reviewedAt": "2026-12-03T05:47:41.928Z",
-  "updateNote": "新增全国段位挑战赛甘肃肃北站；补充安徽宿州站赛期、湖南湘绳超报名截止时刻，并核实河北、四川、广西赛况。",
+  "reviewedAt": "2026-12-04T14:02:28Z",
+  "updateNote": "全国跳绳锦标赛公布12月25—29日赛会时间，预报名已开启。",
   "coverageNote": "本次重点更新近期全国与省级赛事；待公布的正式比赛日期、场馆和规程以主办方通知为准。",
   "sources": [
     {
