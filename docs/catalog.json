@@ -2228,28 +2228,6 @@
         "scheduleNote": "主办方公布比赛日为2027年6月5—6日，京都市具体场馆及报名安排待公布；项目和组别以官方赛事概要为准。"
       },
       {
-        "id": "ujr-championship-world-cup-2027",
-        "title": "2027年UJR跳绳锦标赛暨世界杯",
-        "level": "国际",
-        "system": "国际",
-        "province": "境外",
-        "city": "匈牙利",
-        "venue": "待公布",
-        "startDate": null,
-        "endDate": null,
-        "dateStatus": "planned",
-        "dateLabel": "2027年夏季 · 日期待公布",
-        "registrationDeadline": null,
-        "organizer": "Universal Jump Rope（UJR）",
-        "summary": "主办方宣布2027年夏季在匈牙利举办，设单人绳、交互绳、速度、花样和团体项目。",
-        "eligibility": "参赛组别、报名办法待主办方公布。",
-        "sourceName": "Universal Jump Rope（UJR）",
-        "sourceUrl": "https://ujumprope.org/ujr2027_1/",
-        "documents": [],
-        "year": 2027,
-        "scheduleNote": "赛期、具体场馆和报名安排均待公布；暂不进入月历。"
-      },
-      {
         "id": "zhejiang-student-rope-championship-2026",
         "title": "浙江省第八届学生跳绳锦标赛",
         "level": "省级",
@@ -2619,8 +2597,8 @@
         "scheduleNote": "12月10—14日为报名平台赛会时间，不是正式比赛日。系统显示12月8日00:00截止（即12月7日24:00）；具体比赛日及场馆以组委会后续通知为准。"
       }
     ],
-    "reviewedAt": "2026-12-04T14:18:47Z",
-    "updateNote": "韩国公开赛补充完整赛会时间；新增2027年匈牙利UJR赛事，并更新京都大师赛项目与组别。",
+    "reviewedAt": "2026-12-04T14:26:48Z",
+    "updateNote": "韩国公开赛补充完整赛会时间；京都大师赛更新项目与组别。",
     "coverageNote": "本次重点核对国际赛事；待公布的赛期、场馆和规程以主办方后续通知为准。",
     "sources": [
       {
