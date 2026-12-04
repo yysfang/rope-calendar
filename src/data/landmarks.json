@@ -863,6 +863,20 @@
     "position": "center"
   },
   {
+    "key": "subei-glacier",
+    "place": "肃北",
+    "title": "肃北 · 透明梦柯冰川",
+    "kind": "city",
+    "matches": ["甘肃|酒泉市肃北蒙古族自治县"],
+    "src": "./landmarks/subei-glacier.webp",
+    "mobileSrc": "./landmarks/subei-glacier-mobile.webp",
+    "author": "Windmemories",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20240324_Touming_Mengke_Glacier_01.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "position": "center"
+  },
+  {
     "key": "rope",
     "place": "线上 / 地点待公布",
     "title": "跳绳主题图（AI生成）",

@@ -45,12 +45,12 @@ test('a distinctive venue image applies only to events at that venue', () => {
  assert.equal(module.eventCover({province:'江苏',city:'江阴'}).key,'jiangyin');
 });
 
-test('Subei official poster applies only to the exact event and records its source', () => {
+test('Subei event uses an attributed photo of Subei, without assigning it to other locations', () => {
  const subei = seed.events.find(event => event.id === 'national-duanwei-gansu-subei-2026');
  assert.ok(subei);
- const poster = module.eventCover(subei);
- assert.equal(poster.kind, 'poster');
- assert.match(poster.sourceUrl, /^https:\/\/loopdata\.oss-cn-shanghai\.aliyuncs\.com\//);
- assert.equal(poster.licenseUrl, subei.sourceUrl);
- assert.notEqual(module.eventCover({...subei, id: 'other-event-in-subei'}).kind, 'poster');
+ const photo = module.eventCover(subei);
+ assert.equal(photo.key, 'subei-glacier');
+ assert.match(photo.title, /肃北.*透明梦柯冰川/);
+ assert.match(photo.licenseUrl, /^https:\/\/creativecommons\.org\/licenses\/by-sa\/4\.0\//);
+ assert.notEqual(module.eventCover({...subei, city: '酒泉市'}).key, photo.key);
 });
