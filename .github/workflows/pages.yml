@@ -58,7 +58,11 @@ jobs:
           publish_dir="$RUNNER_TEMP/rope-calendar-pages"
           git worktree add --detach "$publish_dir" origin/gh-pages
           mkdir -p "$publish_dir/docs"
-          rsync -a --delete dist/ "$publish_dir/docs/"
+          # Keep fingerprinted assets so cached pages keep working.
+          mkdir -p "$publish_dir/docs/assets"
+          rsync -a --checksum dist/assets/ "$publish_dir/docs/assets/"
+          # Equal file size and mtime do not imply identical content.
+          rsync -a --checksum --delete --exclude='/assets/' dist/ "$publish_dir/docs/"
           touch "$publish_dir/docs/.nojekyll"
           git -C "$publish_dir" add -A docs
           if git -C "$publish_dir" diff --cached --quiet && [ "$FORCE_PUBLISH" != "true" ]; then
