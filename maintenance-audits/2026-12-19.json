@@ -1,0 +1,631 @@
+{
+  "date": "2026-12-19",
+  "timezone": "Asia/Shanghai",
+  "scope": "GitHub Pages 赛历增量复查。区域条目为当次检索索引，不将未命中视为没有赛事。",
+  "counts": {
+    "before": 89,
+    "added": 17,
+    "updated": 9,
+    "after": 106,
+    "documentReferences": 80,
+    "uniqueFiles": 76,
+    "newFiles": 7
+  },
+  "official": [
+    {
+      "source": "中国毽球跳绳协会",
+      "links": [
+        "http://www.chinajiansheng.com.cn/xhjs/",
+        "http://www.chinajiansheng.com.cn/hywc/",
+        "https://www.sport.gov.cn/stzx/n5434/index.html"
+      ],
+      "result": "协会跳绳栏目可见公告更新至10月，交叉复查社体中心、绳队友赛事和后发通知。"
+    },
+    {
+      "source": "绳队友",
+      "links": [
+        "https://www.crsa.cc/",
+        "https://loopdata.loopsports.cn/notice_culture/list",
+        "https://loopdata.loopsports.cn/china_rope_match/list",
+        "https://www.crsa.cc/#/pages/noteceDetail/index?id=613",
+        "https://www.crsa.cc/#/pages/noteceDetail/index?id=616"
+      ],
+      "result": "2026/2027分别取完整目录，赛事接口两年均返回206条，按赛事去重。年度公告分别为99条和0条。段位赛总规程及图片赛历核对陕西、宁夏、安徽、福建、江西、山东、海南、河北、江苏、东营总决赛，另核肃北。罗城已取消、江苏延期均保留。排除测试站、区县热身、UJR和少数民族联合会相关赛事。"
+    },
+    {
+      "source": "中国学生体育联合会、教育、青少年赛事",
+      "links": [
+        "https://www.sports.edu.cn/",
+        "https://www.sports.edu.cn/tapi/ssportweb/dataList.jsp",
+        "http://www.cnypa.org/"
+      ],
+      "result": "核对通知与竞赛目录和大学生、中小学生、青少年传统体育、阳光体育相关检索。未将单纯招标、展演等列作新增赛期。"
+    },
+    {
+      "source": "微信公众号与公开渠道",
+      "links": [
+        "https://weixin.sogou.com/",
+        "https://www.sogou.com/",
+        "https://www.usijiao.com/news/1456",
+        "https://www.usijiao.com/news/1864",
+        "https://tyj.gz.gov.cn/attachment/8/8113/8113302/10748924.pdf#page=10"
+      ],
+      "result": "微信原文访问出现验证，搜狗网页验证，微信检索未返回正文，未取得两个公众号完整最新目录。参考预报名转述、协会通知报道、体育局计划和报名系统，不能据此断言没有变更。"
+    },
+    {
+      "source": "IJRU及相关主办方",
+      "links": [
+        "https://ijru.sport/events",
+        "https://ijru.sport/2027-world-championships",
+        "https://ijru.sport/2027-world-championships-faq",
+        "https://ijru.sport/s/WC27-Event-Brochure-081226.pdf",
+        "https://www.isfsports.org/sports/jump-rope",
+        "https://jjru.sport/jjru/world-jump-rope-masters-games-2027-en/",
+        "https://www.ajru.sport/ac2026/",
+        "https://erso.info/competitions/",
+        "https://www.hkropeskipping.org/",
+        "https://www.jrfs.org.sg/"
+      ],
+      "result": "12月8日手册65页，分段与完整下载一致。17至19页的赛事、草案赛程和报名节点未变。三场共用新版，挪威公开赛、ISF仍按拟定赛日。未将世锦赛报名期套用于ISF。规则补充文件与韩国公开赛手册逐字节一致，无需替换。"
+    }
+  ],
+  "decisions": [
+    "肃北依据中毽绳协字〔2026〕128号（12月4日）盖章通知与活动规程第2、7页，12月11—14日会期、12—13日比赛、肃北县体育馆、12月7日24时截止。平台结束时间不同，以正式通知为准。原件无可核实公开附件地址，未向公开仓库上传非公开资料。",
+    "全国联赛广州总决赛据中毽绳协字〔2026〕129号公开报道补场馆和报到、离会安排。报名采用平台最新结束日。上虞锦标组和公开组均已截止，场馆和比赛日注明拟定。未用媒体转述替代正式规程下载。",
+    "省站采用绳队友详情30413、30418、30416。福建总决赛为2026赛季，会期按规程为2027年1月1—3日。平台12月26日00时停止报名，显示12月25日24时。安徽宿松站暂列赛会，区别宿州站。陕西五级联赛30330由省体育局等主办。",
+    "香港跳绳强心报名表首页列2026年12月31日前传真，比赛简介列缴费材料2026年12月31日或以前寄回。表内缴费段年份与简介有出入，采用表头报名期限，保留官方原件。",
+    "广东高校赛据广州大学和承办高校，河南濮阳据市政府及国家体育总局。上海梦想杯采用参赛学校及承办校11月29日赛报。福建残疾人跳绳采用9月21—22日实际赛报，未把征求意见稿当规程。上海国际交互绳以政府及参赛单位报道核实。"
+  ],
+  "crossCheck": [
+    "https://www.sport.gov.cn/n20001280/n20001265/n20067706/c30223293/content.html",
+    "https://tyb.gzhs.edu.cn/info/2111/3169.htm",
+    "https://www.ksu.edu.cn/info/1041/38685.htm",
+    "https://www.xaipe.edu.cn/tyjyx/info/1391/29563.htm",
+    "https://kandian.sina.cn/article_1984895831_764f1b5702001bc68.html?from=sports",
+    "https://szb.ngdsb.cn/html/2026-05/20/content_58867_19548641.htm",
+    "https://www.shiep.edu.cn/58/39/c3154a284729/page.htm",
+    "https://jumprope.org.hk/tc/inter-school-competition/",
+    "https://taiwantjru.wixsite.com/tjru/services-7"
+  ],
+  "followUp": [
+    "跟进两家公众号后发改期、补充通知及上虞、花都、肃北的公开规程原件。",
+    "确认安徽宿松站具体比赛日及场馆、ISF单独报名通知，复核台湾跳绳协会规程链接。",
+    "核准京津冀邀请赛、东北三省一区跳绳公开赛和陕西省联赛总决赛的完整日期。"
+  ],
+  "regions": {
+    "北京": {
+      "sport": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://tyj.beijing.gov.cn/bjsports/gzdt84/zwdt/2026112415122899945/index.html",
+          "https://tyj.beijing.gov.cn/bjsports/gzdt84/qthd/543356950/index.html"
+        ]
+      },
+      "education": {
+        "status": "检索结果不足，待核原文"
+      },
+      "finding": "本轮检索未核准其他增量，未覆盖仅在公众号内可见的内容。"
+    },
+    "天津": {
+      "sport": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://sport.hebei.gov.cn/m/view.php?aid=31787",
+          "https://www.tjfsu.edu.cn/2026/0328/c18a10895/page.htm"
+        ]
+      },
+      "education": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://www.tjfsu.edu.cn/2026/0328/c18a10895/page.htm"
+        ]
+      },
+      "finding": "本轮检索未核准其他增量，未覆盖仅在公众号内可见的内容。"
+    },
+    "河北": {
+      "sport": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://szzx.ysu.edu.cn/info/1005/10488.htm",
+          "https://sport.hebei.gov.cn/2026nianzhuanti/2026_diqijie_hebeishengtiyuxiaofei/2026/0625/31787.html"
+        ]
+      },
+      "education": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://szzx.ysu.edu.cn/info/1005/10488.htm",
+          "https://www.hevttc.edu.cn/info/1023/32017.htm"
+        ]
+      },
+      "finding": "本轮检索未核准其他增量，未覆盖仅在公众号内可见的内容。"
+    },
+    "山西": {
+      "sport": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://www.sohu.com/a/1047156971_121119581",
+          "https://www.dt.gov.cn/dtszf/tzggnr/202608/b7a2e4eef68c45d29b9ff5ca7bb97c0f.shtml"
+        ]
+      },
+      "education": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://tyb.czmc.edu.cn/info/1067/7790.htm",
+          "https://www.sxdtdx.edu.cn/news-show-36933.html"
+        ]
+      },
+      "finding": "本轮检索未核准其他增量，未覆盖仅在公众号内可见的内容。"
+    },
+    "内蒙古": {
+      "sport": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://www.imut.edu.cn/info/1157/29029.htm"
+        ]
+      },
+      "education": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://news.imust.edu.cn/info/1006/13829.htm",
+          "https://xsb.bttc.edu.cn/info/1044/15283.htm"
+        ]
+      },
+      "finding": "补自治区学生赛开赛日，保留赛期未完整核实提示。"
+    },
+    "辽宁": {
+      "sport": {
+        "status": "检索结果不足，待核原文"
+      },
+      "education": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://www.sie.edu.cn/info/1958/54961.htm",
+          "https://www.syu.edu.cn/info/1041/15546.htm"
+        ]
+      },
+      "finding": "本轮检索未核准其他增量，未覆盖仅在公众号内可见的内容。"
+    },
+    "吉林": {
+      "sport": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://bkso.baidu.com/item/%E5%90%89%E6%9E%97%E7%9C%81%E8%B7%B3%E7%BB%B3%E5%8D%8F%E4%BC%9A/68889140?fromModule=lemma_inlink",
+          "https://pe.nenu.edu.cn/info/3718/6213.htm"
+        ]
+      },
+      "education": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://www.ccit.edu.cn/info/1007/11021.htm",
+          "https://tyjyb.ccut.edu.cn/info/1062/2485.htm"
+        ]
+      },
+      "finding": "本轮检索未核准其他增量，未覆盖仅在公众号内可见的内容。"
+    },
+    "黑龙江": {
+      "sport": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://tyj.hlj.gov.cn/tyj/c112436/202609/c00_31980774.shtml",
+          "https://tyj.hlj.gov.cn/tyj/c112421/202610/c00_31990113.shtml"
+        ]
+      },
+      "education": {
+        "status": "检索结果不足，待核原文"
+      },
+      "finding": "本轮检索未核准其他增量，未覆盖仅在公众号内可见的内容。"
+    },
+    "上海": {
+      "sport": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://www.shcmusic.edu.cn/_t112/2026/1215/c1404a63006/page.htm",
+          "https://weibo.com/2/detail/5371982394163695"
+        ]
+      },
+      "education": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://www.shcmusic.edu.cn/_t112/2026/1215/c1404a63006/page.htm",
+          "https://www.usst.edu.cn/2026/1201/c934a71441/page.htm"
+        ]
+      },
+      "finding": "补国际交互绳大奖赛、梦想杯、阳光体育大联赛高校踢跳比赛。"
+    },
+    "江苏": {
+      "sport": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://sports.nanjing.gov.cn/gzdt/202611/t20261125_6048235.html"
+        ]
+      },
+      "education": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://xinwen.hau.edu.cn/info/1003/48598.htm",
+          "https://www.siit.edu.cn/2026/1207/c4323a121864/page.htm"
+        ]
+      },
+      "finding": "补省大学生锦标赛。全国段位挑战赛江苏站仍按延期处理。"
+    },
+    "浙江": {
+      "sport": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://www.ceccen.com/lianmeng/1577439609.html",
+          "https://www.jxycu.edu.cn/2023/1115/c921a125377/page.htm"
+        ]
+      },
+      "education": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://tidenews.com.cn/news.html?id=2447034",
+          "https://www.zjjs.edu.cn/content.jsp?id=ff808081a0b1889601a21f1e04d70afb"
+        ]
+      },
+      "finding": "全国锦标赛两个组别均已关闭报名。华通体育馆和具体比赛日标拟定。"
+    },
+    "安徽": {
+      "sport": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://www.hfnu.edu.cn/info/1044/409533.htm",
+          "https://m.sohu.com/a/1031177690_121119581"
+        ]
+      },
+      "education": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://www.hfnu.edu.cn/info/1044/409533.htm"
+        ]
+      },
+      "finding": "新增宿松站，更新宿州站报名钟点，精英赛按平台暂列时间。三场均不推定正式比赛日。"
+    },
+    "福建": {
+      "sport": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://www.52hrtt.com/in/n/w/info/F1786947599615",
+          "https://www.52hrtt.com/laowo/n/w/info/G1785825721788"
+        ]
+      },
+      "education": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://www.fjwzy.edu.cn/info/1040/32721.htm",
+          "https://www.qvtu.edu.cn/jiaowuchu/info/1069/3215.htm"
+        ]
+      },
+      "finding": "补厦门站、总决赛和规程，补惠安站及残疾人跳绳竞赛。"
+    },
+    "江西": {
+      "sport": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://www.jxue.edu.cn/2026/1021/c17a48342/page.htm",
+          "https://www.jjxw.cn/article/2026/10/26/805134.html"
+        ]
+      },
+      "education": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://www.jxue.edu.cn/2026/1021/c17a48342/page.htm",
+          "https://ncuky.edu.cn/info/1002/6431.htm"
+        ]
+      },
+      "finding": "本轮检索未核准其他增量，未覆盖仅在公众号内可见的内容。"
+    },
+    "山东": {
+      "sport": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://sports.iqilu.com/luneng/2026/0425/5909388.shtml",
+          "https://tyx.sdua.edu.cn/2024/0619/c18123a269744/page.htm"
+        ]
+      },
+      "education": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://tyb.qd.sdu.edu.cn/info/1020/1940.htm",
+          "https://tyb.qd.sdu.edu.cn/info/1017/1953.htm"
+        ]
+      },
+      "finding": "补临邑省赛总决赛，东营全国段位总决赛独立保留。"
+    },
+    "河南": {
+      "sport": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://www.sport.gov.cn/n14471/n14487/n14524/c30096784/content.html",
+          "https://www.puyang.gov.cn/content/2026/1414531.html"
+        ]
+      },
+      "education": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://hactcm.edu.cn/info/1024/439424.htm",
+          "https://news.hpu.edu.cn/info/1004/25945.htm"
+        ]
+      },
+      "finding": "据濮阳市政府和体育总局补濮阳站。"
+    },
+    "湖北": {
+      "sport": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://m.cnhubei.com/content/2020-12/30/content_13532934.html",
+          "https://www.sport.gov.cn/n14471/n14488/n14525/c29296734/content.html"
+        ]
+      },
+      "education": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://www.thepaper.cn/newsDetail_forward_34630415",
+          "https://www.hgnu.edu.cn/2026/0706/c4060a128470/page.htm"
+        ]
+      },
+      "finding": "本轮检索未核准其他增量，未覆盖仅在公众号内可见的内容。"
+    },
+    "湖南": {
+      "sport": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://www.changde.gov.cn/cdzx/cdyw/content_78206743",
+          "https://ty.hieu.edu.cn/info/1036/3454.htm"
+        ]
+      },
+      "education": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://ty.hieu.edu.cn/info/1036/3454.htm",
+          "https://m.voc.com.cn/xhn/news/202411/21295112.html"
+        ]
+      },
+      "finding": "湘绳超以完整规程12月11至13日为准，未将系统的单日记录当作改期。"
+    },
+    "广东": {
+      "sport": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://tyb.gdut.edu.cn/info/1117/3603.htm"
+        ]
+      },
+      "education": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://news.gkd.edu.cn/contents/2389/9424.html",
+          "https://pdf.gdbsbm.com/activity/199"
+        ]
+      },
+      "finding": "更新花都总决赛、广东省大学生锦标赛。"
+    },
+    "广西": {
+      "sport": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://www.sohu.com/a/1037457317_121119581",
+          "https://bkso.baidu.com/item/2026%E5%B9%B4%E5%85%A8%E5%9B%BD%E8%B7%B3%E7%BB%B3%E8%81%94%E8%B5%9B%EF%BC%88%E5%B9%BF%E8%A5%BF%E6%9F%B3%E5%B7%9E%E7%AB%99%EF%BC%89/68196327?fromModule=lemma_inlink"
+        ]
+      },
+      "education": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://tyxy.gxu.edu.cn/info/1119/2791.htm",
+          "https://www.gxtznn.com/tyjjglx/info/1081/5113.htm"
+        ]
+      },
+      "finding": "罗城取消优先。"
+    },
+    "海南": {
+      "sport": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://www.cnsonews.com.cn/sports/20261216/4e4100b2552a1aa50204e211b1b8ec96.html",
+          "https://aidongw.com/Qmjs/detail/id/9837"
+        ]
+      },
+      "education": {
+        "status": "检索结果不足，待核原文"
+      },
+      "finding": "本轮检索未核准其他增量，未覆盖仅在公众号内可见的内容。"
+    },
+    "重庆": {
+      "sport": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://www.zgshwz.com.cn/html/2026/chengshi_1207/108945.html",
+          "https://news.iqilu.com/meitituijian/20180512/3914033.shtml"
+        ]
+      },
+      "education": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://news.iqilu.com/meitituijian/20180512/3914033.shtml",
+          "https://k.sina.com.cn/article_7840319991_1d351c9f7001017v2i.html"
+        ]
+      },
+      "finding": "本轮检索未核准其他增量，未覆盖仅在公众号内可见的内容。"
+    },
+    "四川": {
+      "sport": {
+        "status": "检索结果不足，待核原文"
+      },
+      "education": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://suining.scol.com.cn/sdxwtt/202611/83364275.html",
+          "https://m.scjyxw.com/show-280-466553.html"
+        ]
+      },
+      "finding": "本轮检索未核准其他增量，未覆盖仅在公众号内可见的内容。"
+    },
+    "贵州": {
+      "sport": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://www.sohu.com/a/1091845946_121119581",
+          "https://www.sport.gov.cn/n14471/n14495/n14543/c30192945/content.html"
+        ]
+      },
+      "education": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://www.arrbid.com/biddetail/2026-7C4353B7FCDA4F67BE73E4EC2EE54377.html",
+          "https://www.gztrc.edu.cn/xww/info/1011/75031.htm"
+        ]
+      },
+      "finding": "本轮检索未核准其他增量，未覆盖仅在公众号内可见的内容。"
+    },
+    "云南": {
+      "sport": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://kandian.sina.cn/article_1269957363_4bb202f301901djca.html?from=sports",
+          "https://kandian.sina.cn/article_2370746434_8d4eb84204001conu.html"
+        ]
+      },
+      "education": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://kandian.sina.cn/article_1269957363_4bb202f301901djca.html?from=sports",
+          "https://ggty.xyu.edu.cn/info/1137/1939.htm"
+        ]
+      },
+      "finding": "本轮检索未核准其他增量，未覆盖仅在公众号内可见的内容。"
+    },
+    "西藏": {
+      "sport": {
+        "status": "检索结果不足，待核原文"
+      },
+      "education": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://wlt.xizang.gov.cn/xwzx_69/wlyw/dsdt/201905/t20190515_120927.html"
+        ]
+      },
+      "finding": "本轮检索未核准其他增量，未覆盖仅在公众号内可见的内容。"
+    },
+    "陕西": {
+      "sport": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://www.xaipe.edu.cn/jsxlc/info/1004/4030.htm",
+          "https://tyj.baoji.gov.cn/zzzb/xqxw/202609/t20260922_1303787.html"
+        ]
+      },
+      "education": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://www.xaipe.edu.cn/jsxlc/info/1004/4030.htm",
+          "https://www.xaipe.edu.cn/tyjyx/info/1391/29563.htm"
+        ]
+      },
+      "finding": "补五级联赛咸阳站规程及学生赛。省跳绳联赛总决赛缺可核准赛日。"
+    },
+    "甘肃": {
+      "sport": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://www.zhangye.gov.cn/tyj/dzdt/rdtj/202606/t20260609_1551736.html"
+        ]
+      },
+      "education": {
+        "status": "检索结果不足，待核原文"
+      },
+      "finding": "肃北站以12月4日协会通知和规程为准。"
+    },
+    "青海": {
+      "sport": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://finance.sina.com.cn/roll/2026-04-25/doc-inhvtryx0517462.shtml"
+        ]
+      },
+      "education": {
+        "status": "检索结果不足，待核原文"
+      },
+      "finding": "本轮检索未核准其他增量，未覆盖仅在公众号内可见的内容。"
+    },
+    "宁夏": {
+      "sport": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://www.sport.gov.cn/stzx/n5437/c30212514/content.html",
+          "https://www.sport.gov.cn/n20001280/index.html"
+        ]
+      },
+      "education": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://www.nxmu.edu.cn/info/1202/10274.htm",
+          "https://www.nxmu.edu.cn/tybn/info/1013/1791.htm"
+        ]
+      },
+      "finding": "补自治区第三届学生锦标赛。"
+    },
+    "新疆": {
+      "sport": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://www.sohu.com/a/1092482724_121955537",
+          "https://www.weh.gov.cn/weh/qzwyw/202610/db95ce625cee4a76862c231dd3782fad.shtml"
+        ]
+      },
+      "education": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://jyt.xinjiang.gov.cn/edu/jiaoyudt/202612/573216e1c4224e66b8b47af2963ee4a4.shtml",
+          "https://www.ksu.edu.cn/info/1041/38685.htm"
+        ]
+      },
+      "finding": "按自治区教育厅会期与喀什大学闭幕报道补学生校园联赛。"
+    },
+    "香港": {
+      "sport": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://hkrsf.org/%E6%85%B6%E7%A5%9D%E9%A6%99%E6%B8%AF%E5%9B%9E%E6%AD%B8-30-%E5%91%A8%E5%B9%B4-%E8%91%B5%E9%9D%92%E5%8D%80%E8%B7%B3%E7%B9%A9%E9%8C%A6%E6%A8%99%E8%B3%BD-2027/",
+          "https://www.tongsrsa.com/post/elite-championships2027"
+        ]
+      },
+      "education": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://jumprope.org.hk/tc/inter-school-competition/",
+          "https://www.hkropeskipping.org/_files/ugd/d025ad_9762e894431b41beaaf03c444457aec7.pdf#page=1"
+        ]
+      },
+      "finding": "补跳绳强心校际花式跳绳比赛和三份原件。全港精英赛非连续日期单独保留。"
+    },
+    "澳门": {
+      "sport": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://tyj.beijing.gov.cn/bjsports/gzdt84/zwdt/2026112415122899945/index.html",
+          "https://macausports.com.mo/news/show_41mvzekxmgs90796zzq7j00exx.html"
+        ]
+      },
+      "education": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://www.youtube.com/watch?v=1otp2wJe2h4",
+          "https://macausports.com.mo/news/show_41mvzekxmgs90796zzq7j00exx.html"
+        ]
+      },
+      "finding": "本轮检索未核准其他增量，未覆盖仅在公众号内可见的内容。"
+    },
+    "台湾": {
+      "sport": {
+        "status": "检索结果不足，待核原文"
+      },
+      "education": {
+        "status": "有检索结果，非逐页直连",
+        "links": [
+          "https://www.zjps.tp.edu.tw/uploads/16982113127828d4AWKWB.pdf#page=5",
+          "https://www.tc.edu.tw/news-file/66f50ce3b8845550a251b912.cab#page=18"
+        ]
+      },
+      "finding": "协会公开表格为2027赛季，但专项规程无法读取。未用往年时间或仅有表格的记录推断赛期。"
+    }
+  }
+}

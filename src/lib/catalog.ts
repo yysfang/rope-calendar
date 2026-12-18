@@ -151,7 +151,7 @@ export function buildICS(events: RopeEvent[]): string {
       const end = new Date((event.competitionDates?start:(event.endDate || start)) + 'T00:00:00Z');
       end.setUTCDate(end.getUTCDate()+1);
       const uid=event.competitionDates?`${event.id}-${start}`:event.id;
-      lines.push('BEGIN:VEVENT',`UID:${uid}@rope-calendar`, `DTSTAMP:${new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d{3}Z$/,'Z')}`,`DTSTART;VALUE=DATE:${start.replace(/-/g,'')}`,`DTEND;VALUE=DATE:${end.toISOString().slice(0,10).replace(/-/g,'')}`,`SUMMARY:${escapeICS(event.title+(period?'（赛会时间）':''))}`,`LOCATION:${escapeICS(view.location)}`,`DESCRIPTION:${escapeICS(`${period?`赛会时间：${dateLabel(event)}\n`:''}${event.summary}\n官方来源：${event.sourceName}\n${event.sourceUrl}\n${event.scheduleNote || ''}`)}`,`URL:${event.sourceUrl}`,'END:VEVENT');
+      lines.push('BEGIN:VEVENT',`UID:${uid}@rope-calendar`, `DTSTAMP:${new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d{3}Z$/,'Z')}`,`DTSTART;VALUE=DATE:${start.replace(/-/g,'')}`,`DTEND;VALUE=DATE:${end.toISOString().slice(0,10).replace(/-/g,'')}`,`SUMMARY:${escapeICS(event.title+(period?'（赛会时间）':''))}`,`LOCATION:${escapeICS(view.location)}`,`DESCRIPTION:${escapeICS(`${period?`赛会时间：${dateLabel(event)}\n`:''}${event.summary}\n来源：${event.sourceName}\n${event.sourceUrl}\n${event.scheduleNote || ''}`)}`,`URL:${event.sourceUrl}`,'END:VEVENT');
     }
   }
   return [...lines,'END:VCALENDAR'].map(foldICS).join('\r\n')+'\r\n';
