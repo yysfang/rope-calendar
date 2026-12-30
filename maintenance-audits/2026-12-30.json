@@ -1,0 +1,71 @@
+{
+  "base": "a4561a5a9f1bebe1b91a4d7a1436347f98be6148",
+  "reviewedAt": "2026-12-30T03:37:59Z",
+  "changes": [
+    "河北总决赛30423仅见报名平台，配图为贵阳旧赛，暂列赛会，不入月历。",
+    "福建30418正文与存档一致，register_end_date 1798646340，更新报名截止。",
+    "香港修订个人团体截止日期，2月20日独立章程单列，保留原附件。"
+  ],
+  "pdf": [
+    "https://www.hkropeskipping.org/_files/ugd/d025ad_8cf2abff97ad4fcb93ff4216784e3afd.pdf",
+    "https://www.hkropeskipping.org/_files/ugd/d025ad_4c89e0744cdc465aac9b09cecf63a38c.pdf"
+  ],
+  "directories": [
+    "绳队友赛事两页200+7，公告653，613总规程及616图片赛历，最新686、687为成绩。江苏延期、罗城取消保留，东营和肃北单列。30409区协会指导商业邀请赛暂不收。",
+    "学体联通知393条，400为征集。体育总局、教育部、IJRU、ISF、ERSO、香港及新加坡入口，IJRU三份文件链接未变。美国国内选拔未收。"
+  ],
+  "urls": [
+    "https://ijru.sport/events",
+    "https://ijru.sport/2027-world-championships",
+    "https://www.isfsports.org/sports/jump-rope",
+    "https://www.ajru.sport/ac2026/",
+    "https://erso.info/competitions/",
+    "https://www.hkropeskipping.org/elite-championships",
+    "https://www.jrfs.org.sg/",
+    "https://www.chinajiansheng.com.cn/xhjs/",
+    "https://www.chinajiansheng.com.cn/hywc/",
+    "https://www.moe.gov.cn/",
+    "https://www.cnypa.org/",
+    "https://www.sport.gov.cn/stzx/n5434/index.html",
+    "https://www.crsa.cc/#/pages/event/eventDetail/index?id=30423"
+  ],
+  "provinceSearch": [
+    "北京",
+    "天津",
+    "河北",
+    "山西",
+    "内蒙古",
+    "辽宁",
+    "吉林",
+    "黑龙江",
+    "上海",
+    "江苏",
+    "浙江",
+    "安徽",
+    "福建",
+    "江西",
+    "山东",
+    "河南",
+    "湖北",
+    "湖南",
+    "广东",
+    "广西",
+    "海南",
+    "重庆",
+    "四川",
+    "贵州",
+    "云南",
+    "西藏",
+    "陕西",
+    "甘肃",
+    "青海",
+    "宁夏",
+    "新疆"
+  ],
+  "scope": "按逐省清单分省检索，限定12月17日后，结果含旧文。未逐一遍历所有省厅、协会或公众号。全国系列结合目录、已有数据及关键词筛查，未逐站重读所有原件。",
+  "limitations": [
+    "协会官网及两栏目、青少年宫协会503。AJRU未提取到有效新赛程。公众号历史目录未完整取得。",
+    "湖南初中生小学生决赛、海南五指山站、贵州省运会见报道，待核官方原文与完整日期。"
+  ],
+  "verification": "39项通过，类型检查和构建通过，108条、82处附件引用、78个文件。1366和390宽度筛选及本地DDCHK PDF响应检查。"
+}

@@ -2442,35 +2442,34 @@
     },
     {
       "id": "hongkong-elite-2027",
-      "title": "全港精英跳绳比赛2027暨中国香港代表队选拔赛",
+      "title": "全港精英跳绳比赛2027暨中国香港代表队选拔赛（个人及团体赛）",
       "level": "省级",
       "system": "体育",
       "province": "香港",
       "city": "香港",
-      "venue": "保荣路体育馆、土瓜湾体育馆、深水埗体育馆（按赛日）",
+      "venue": "保荣路体育馆、土瓜湾体育馆",
       "startDate": "2027-01-10",
-      "endDate": "2027-02-20",
+      "endDate": "2027-01-31",
       "dateStatus": "confirmed",
-      "dateLabel": "2027年1月10、17、24、31日及2月20日",
+      "dateLabel": "2027年1月10、17、24、31日",
       "scheduleType": "competition",
       "competitionDates": [
         "2027-01-10",
         "2027-01-17",
         "2027-01-24",
-        "2027-01-31",
-        "2027-02-20"
+        "2027-01-31"
       ],
-      "registrationDeadline": "2026-12-10",
+      "registrationDeadline": "2026-12-21",
       "organizer": "中国香港跳绳总会",
-      "summary": "按女子、男子、公开组、个人赛及表演杯与交互绳项目分日举行。",
+      "summary": "1月10日女子组，17日男子组，24日公开组，31日个人赛。",
       "eligibility": "个人及团体赛面向具有效会籍的香港特别行政区居民，最低参赛年龄为9岁；具体资格见章程。",
       "sourceName": "中国香港跳绳总会",
       "sourceUrl": "https://www.hkropeskipping.org/elite-championships",
       "documents": [
         {
-          "title": "全港精英跳绳比赛2027个人及团体赛章程",
-          "url": "https://www.hkropeskipping.org/_files/ugd/d025ad_3559cc5d8b444983a3044659712f7a7a.pdf",
-          "localPath": "/regulations/hkrsa-elite-2027-competition-rules.pdf",
+          "title": "全港精英跳绳比赛2027个人及团体赛章程（修订版）",
+          "url": "https://www.hkropeskipping.org/_files/ugd/d025ad_8cf2abff97ad4fcb93ff4216784e3afd.pdf",
+          "localPath": "/regulations/hkrsa-elite-2027-individual-team-dec21.pdf",
           "format": "PDF",
           "kind": "regulation"
         },
@@ -2480,10 +2479,17 @@
           "localPath": "/regulations/hkrsa-elite-2027-rules-appendix.pdf",
           "format": "PDF",
           "kind": "rules"
+        },
+        {
+          "title": "个人及团体赛原章程（报名截止以修订版为准）",
+          "url": "https://www.hkropeskipping.org/_files/ugd/d025ad_3559cc5d8b444983a3044659712f7a7a.pdf",
+          "localPath": "/regulations/hkrsa-elite-2027-competition-rules.pdf",
+          "format": "PDF",
+          "kind": "regulation"
         }
       ],
       "year": 2027,
-      "scheduleNote": "个人及团体赛12月10日上午11:00截止报名。1月10日女子组在保荣路体育馆，1月17、24、31日分别为男子组、公开组及个人赛，均在土瓜湾体育馆；2月20日表演杯及DDCHK在深水埗体育馆，详见该组别后续章程。"
+      "scheduleNote": "12月21日11:00截止报名。1月10日在保荣路体育馆，其余三个赛日在土瓜湾体育馆。2月20日另设选拔重赛、表演杯及DDCHK。"
     },
     {
       "id": "guangxi-interschool-rope-2026",
@@ -2640,7 +2646,7 @@
       "dateStatus": "confirmed",
       "dateLabel": "2027年1月1—3日（赛会时间）",
       "scheduleType": "event-period",
-      "registrationDeadline": "2026-12-25",
+      "registrationDeadline": "2026-12-30",
       "registrationStartDate": "2026-12-12",
       "organizer": "福建省跳绳协会",
       "summary": "设个人及集体速度、花样、表演、集体规定和传统特色项目。",
@@ -2657,7 +2663,7 @@
         }
       ],
       "year": 2027,
-      "scheduleNote": "12月25日24:00截止报名。2027年1月1日报到，2—3日比赛。"
+      "scheduleNote": "报名系统显示12月30日23:59截止。1月1日报到，2—3日比赛。"
     },
     {
       "id": "anhui-susong-championship-2026",
@@ -3001,10 +3007,68 @@
       "sourceUrl": "https://www.cnsonews.com.cn/sports/20261215/11db2be059cd5344620c299dada117fd.html",
       "documents": [],
       "year": 2026
+    },
+    {
+      "id": "hongkong-ddchk-show-2027",
+      "title": "全港精英跳绳比赛2027暨中国香港代表队选拔赛（表演杯及DDCHK）",
+      "level": "省级",
+      "system": "体育",
+      "province": "香港",
+      "city": "香港",
+      "venue": "深水埗体育馆",
+      "startDate": "2027-02-20",
+      "endDate": "2027-02-20",
+      "dateStatus": "confirmed",
+      "dateLabel": "2027年2月20日",
+      "scheduleType": "competition",
+      "competitionDates": [
+        "2027-02-20"
+      ],
+      "registrationDeadline": "2027-01-15",
+      "organizer": "中国香港跳绳总会",
+      "summary": "表演杯及香港交互绳大赛（DDCHK）报名于1月15日17:00截止。",
+      "eligibility": "表演杯按学校、团体及属会会员资格报名。DDCHK非本地参赛者可免香港总会会籍要求。",
+      "sourceName": "中国香港跳绳总会",
+      "sourceUrl": "https://www.hkropeskipping.org/elite-championships",
+      "documents": [
+        {
+          "title": "全港精英跳绳比赛2027表演杯及DDCHK章程",
+          "url": "https://www.hkropeskipping.org/_files/ugd/d025ad_4c89e0744cdc465aac9b09cecf63a38c.pdf",
+          "localPath": "/regulations/hkrsa-elite-2027-ddchk-show.pdf",
+          "format": "PDF",
+          "kind": "regulation"
+        }
+      ],
+      "year": 2027,
+      "scheduleNote": "2月20日9:00起安排选拔重赛及彩排，11:00—20:00安排表演杯与DDCHK彩排及比赛。"
+    },
+    {
+      "id": "hebei-league-final-shijiazhuang-2027",
+      "title": "361度儿童第五届跳绳大赛（石家庄站）暨河北省跳绳联赛总决赛",
+      "level": "省级",
+      "system": "体育",
+      "province": "河北",
+      "city": "石家庄",
+      "venue": "",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-02",
+      "dateStatus": "planned",
+      "dateLabel": "2027年1月1—2日（暂定赛会时间）",
+      "scheduleType": "event-period",
+      "registrationDeadline": "2026-12-28",
+      "registrationStartDate": "2026-12-25",
+      "organizer": "",
+      "summary": "河北省跳绳联赛总决赛，具体比赛日及场馆待公布。",
+      "eligibility": "",
+      "sourceName": "绳队友赛事平台",
+      "sourceUrl": "https://www.crsa.cc/#/pages/event/eventDetail/index?id=30423",
+      "documents": [],
+      "year": 2027,
+      "scheduleNote": "报名平台暂列1月1—2日，具体安排以组委会通知为准。"
     }
   ],
-  "reviewedAt": "2026-12-18T17:19:01Z",
-  "updateNote": "补充福建联赛厦门站、总决赛、安徽宿松站和香港校际赛。更新全国锦标赛、联赛总决赛与肃北站安排，替换世锦赛及同期赛事手册。",
+  "reviewedAt": "2026-12-30T03:37:59Z",
+  "updateNote": "新增河北省跳绳联赛总决赛，更新福建总决赛报名截止时间及全港精英赛两份章程。",
   "coverageNote": "赛期及报名安排以主办方最新通知为准。",
   "sources": [
     {
@@ -3400,6 +3464,11 @@
     {
       "name": "CJRU绳队友 · 联赛总决赛预报名公告",
       "url": "https://www.crsa.cc/#/pages/noteceDetail/index?id=685",
+      "category": "赛事通知"
+    },
+    {
+      "name": "绳队友赛事平台",
+      "url": "https://www.crsa.cc/#/pages/event/eventDetail/index?id=30423",
       "category": "赛事通知"
     }
   ],
